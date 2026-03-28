@@ -1,0 +1,13 @@
+{
+  "valid_auth": {
+    "username": "admin",
+    "password": "password123"
+  },
+  "invalid_auth": {
+    "username": "admin",
+    "password": "wrongPass"
+  },
+  "missing_password": {
+    "username": "admin"
+  }
+}

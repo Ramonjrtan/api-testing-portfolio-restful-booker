@@ -1,0 +1,31 @@
+{
+  "create_missing_firstname": {
+    "lastname": "Doe",
+    "totalprice": 180,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-14"
+    }
+  },
+  "create_invalid_totalprice": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": "one hundred",
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-14"
+    }
+  },
+  "create_invalid_dates": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 180,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "10-04-2026",
+      "checkout": "14-04-2026"
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "create_booking_valid": {
+    "firstname": "Jane",
+    "lastname": "Doe",
+    "totalprice": 180,
+    "depositpaid": true,
+    "bookingdates": {
+      "checkin": "2026-04-10",
+      "checkout": "2026-04-14"
+    },
+    "additionalneeds": "Breakfast"
+  },
+  "update_booking_valid": {
+    "firstname": "Janet",
+    "lastname": "Doe",
+    "totalprice": 220,
+    "depositpaid": false,
+    "bookingdates": {
+      "checkin": "2026-04-12",
+      "checkout": "2026-04-16"
+    },
+    "additionalneeds": "Lunch"
+  },
+  "patch_booking_valid": {
+    "firstname": "UpdatedOnly"
+  }
+}
